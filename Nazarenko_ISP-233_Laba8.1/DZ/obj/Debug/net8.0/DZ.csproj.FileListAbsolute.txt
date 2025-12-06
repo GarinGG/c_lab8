@@ -1,0 +1,15 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.AssemblyInfoInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.AssemblyInfo.cs
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.csproj.CoreCompileInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\bin\Debug\net8.0\DZ.exe
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\bin\Debug\net8.0\DZ.deps.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\bin\Debug\net8.0\DZ.runtimeconfig.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\bin\Debug\net8.0\DZ.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\bin\Debug\net8.0\DZ.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\refint\DZ.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.genruntimeconfig.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\ref\DZ.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba8.1\DZ\obj\Debug\net8.0\DZ.sourcelink.json
